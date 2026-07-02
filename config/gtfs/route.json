@@ -1,9 +1,78 @@
 {
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
+    "route_id_previous_char_configs": [
+        {
+            "char": "LIPY",
+            "id_part": 12916250000
+        },
+        {
+            "char": "TIL",
+            "id_part": 209120000
+        },
+        {
+            "char": "TILEO",
+            "id_part": 209125150000
+        }
+    ],
+    "route_short_name_to_route_id_configs": [
+        {
+            "route_short_name": "BALAD",
+            "route_id": 21121400
+        },
+        {
+            "route_short_name": "MATIN",
+            "route_id": 13120914000
+        },
+        {
+            "route_short_name": "NAV",
+            "route_id": 1401220000
+        },
+        {
+            "route_short_name": "SAV-AX",
+            "route_id": 19122012400
+        },
+        {
+            "route_short_name": "SOIR",
+            "route_id": 191591800
+        }
+    ],
+    "route_short_name_cleaners": [
+        {
+            "regex": "\\s+"
+        }
+    ],
     "default_route_long_name_enabled": true,
+    "direction_headsign_cleaners_comment": "sometimes starts with 'City - ..' sometimes starts with 'from - to'",
+    "direction_headsign_ignore_trip_headsign": true,
+    "direction_headsign_cleaners": [
+        {
+            "regex": "^[^(]+\\(|\\)$",
+            "comment": "Keep City from cleanen stop name"
+        }
+    ],
+    "allow_non_descriptive_head_signs_until": {
+        "536": "20260830",
+        "612": "20260830",
+        "620": "20260830",
+        "653": "20260830",
+        "675": "20260830",
+        "1401220000": "20260830",
+        "12916250006": "20260830",
+        "209125150001": "20260830",
+        "209125150002": "20260830"
+    },
     "direction_finder_enabled": true,
     "trip_headsign_remove_via": true,
-    "trip_headsign_cleaners": [],
-    "stop_name_cleaners": []
+    "stop_id_cleanup_regex": "[A-Z]$",
+    "stop_id_cleanup_regex_comment": "ends with letter (sometimes)",
+    "stop_id_not_unique_allowed": true,
+    "stop_id_not_unique_allowed_comment": "merge stops with ID 123 and 123A",
+    "stop_name_cleaners": [
+        {
+            "regex": "^((?:(?! - )[\\s\\S])*)(\\s+-\\s+)(.+)$",
+            "replacement": "$3 ($1)",
+            "comment": "Fix the stop name format (from 'City - Stop name' to 'Stop name (City)')"
+        }
+    ]
 }

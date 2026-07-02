@@ -1,0 +1,321 @@
+101,'101','Campestre Et Luc - Le Vigan','74CFE2',48626,3
+102,'102','Ganges - Saint-Roman De Codieres','F5AE81',48627,3
+103,'103','Pompignan - St-Hippolyte Fort','718FAB',48628,3
+104,'104','Le Vigan - Arphy','246F25',48629,3
+105,'105','Vissec - Le Vigan','F072AB',48630,3
+106,'106','St-Andre Majencoule - Vigan','F17051',48631,3
+108,'108','Le Vigan - Treves','2B5C9E',48633,3
+109,'109','Saint-Jean Du Gard - L''Estrechure','B74426',48634,3
+110,'110','Blandas - St-Maurice Navacelle','ECC714',48656,3
+112,'112','Saint-Jean Du Gard - Nimes','77C581',48658,3
+113,'113','Ales - Saint-Ambroix','F19FC1',48659,3
+114,'114','Ales - Nimes','25BCAD',48660,3
+115,'115','Ales - Avignon','BCD5EC',48661,3
+121,'121','Pont Saint-Esprit - Nimes','EE7F00',48688,3
+122,'122','Pont Saint-Esprit - Avignon','2DA6DD',48689,3
+123,'123','Bagnols Sur Ceze - Avignon','7F4A5F',48690,3
+125,'125','Estezargues - Nimes','7E8525',48692,3
+130,'130','Arles - Nimes','D38449',48718,3
+132,'132','Le Grau Du Roi - Nimes','D5C7A1',48720,3
+133,'133','Le Cailar - Nimes','E43417',48721,3
+134,'134','Vauvert - Nimes','0D89AF',48722,3
+135,'135','Lunel - Nimes','EAC616',48723,3
+136,'136','Lunel - Sommieres - Nimes','B656A0',48724,3
+140,'140','Le Vigan - Nimes','C3A658',48749,3
+141,'141','Sommieres - Nimes','A7CD50',48750,3
+142,'142','Le Vigan - Ales','7D2F92',48751,3
+150,'150','Tarascon - Avignon','6C89C5',48780,3
+151,'151','Nimes - Avignon','EC0975',48781,3
+152,'152','Saint-Ambroix - Nimes','7F76B7',48782,3
+201,'201','Laguiole - Espalion - Rodez','B0C638',49587,3
+202,'202','St Sernin - St Affrique - Millau','B0C638',49588,3
+203,'203','Rodez - Villefranche De Rouergue','EE7F00',49589,3
+204,'204','Decazeville - Rodez','F174AC',49590,3
+205,'205','Figeac - Villefranche','4D499D',49591,3
+212,'212','Mur Barrez - Entraygues - Espalion','F69B27',49619,3
+213,'213','Saint Geniez D''Olt - Rodez','EE6C4D',49620,3
+214,'214','Millau - Rodez','ECC714',49621,3
+215,'215','Meyrueis - Millau','008DCF',49622,3
+216,'216','Saint Affrique - Rodez','916CAF',49623,3
+217,'217','La Cavalerie - Millau','F99B1D',49624,3
+219,'219','Requista -Rodez','2DA6DD',49626,3
+220,'220','Naucelle - Rodez','74CFE2',49648,3
+221,'221','Villefranche Rouergue - Rieupeyroux - Rodez','E43417',49649,3
+222,'222','Decazeville - Villefranche Rouergue','8CCA87',49650,3
+223,'223','Conques - Marcillac - Rodez','9E1F62',49651,3
+234,'234','Saint Affrique - Montpellier','246F25',49683,3
+251,'251','Mende - Florac - Ales','F073AB',49742,3
+253,'253','Mende - Bagnols - Ston Mont Lozere','EE3611',49744,3
+254,'254','Mende - Villefort - Garde Guerin','E95263',49745,3
+256,'256','Langogne - Grandrieu - Bisons - Langogne','F073AB',49747,3
+258,'258','Florac - Ste Enimie - Le Rozier','2B5C9E',49749,3
+259,'259','Mende - Ste Enimie - Meyrueis','2DA6DD',49750,3
+260,'260','Mende - Marvejols -Nasbinals','5AB383',49772,3
+261,'261','Florac - Pont Montvert - Mont Lozere','4F2BFF',49773,3
+280,'280','Mende - Millau - Montpellier','E95263',49834,3
+282,'282','Mende - Bastide - Langogne - Puy','2DA6DD',49836,3
+283,'283','Mende - Marvejols - Clermont-Ferrand','7D2F92',49837,3
+301,'301','Villemur Sur Tarn - Eurocentre - Toulouse Borderouge (M)','0FB48E',50548,3
+302,'302','Larra - Grenade - Eurocentre - Toulouse Borderouge (M)','2DA6DD',50549,3
+303,'303','Nailloux- Ramonville - Toulouse Ups (M)','E43417',50550,3
+304,'304','Bessieres - Montastruc - Balma (M)','7D2F92',50551,3
+305,'305','Rieumes - Fontenilles - Toulouse Arene (M)','EE6C4D',50552,3
+310,'310','St-Leon - Villefranche-De-Lauragais','2DA6DD',50578,3
+313,'313','Daujas - Gaillac-Toulza - Auterive','F073AB',50581,3
+314,'314','Castagnede - Saint-Gaudens','F69B27',50582,3
+315,'315','Betchat - Salies-Du-Salat','FFCE05',50583,3
+316,'316','Betchat - Saint-Gaudens','EC0975',50584,3
+317,'317','Bachas - Saint-Gaudens','4D499D',50585,3
+318,'318','Mazeres - Auterive - Toulouse Empalot (M)','00A883',50586,3
+319,'319','Saverdun - Miremont - Toulouse Empalot (M)','EC0975',50587,3
+320,'320','Aurignac - St-Martory - Boussens Sncf','86C783',50609,3
+324,'324','Pouy-De-Touges - Berat - Muret Sncf','916CAF',50613,3
+325,'325','Auterive - Lagardelle - Muret Sncf','FFCE05',50614,3
+326,'326','Burgaud - Grenade - Castelnau Estretefonds Sncf','7D2F92',50615,3
+327,'327','Montgeard - Nailloux - Villefranche Sncf','4CB944',50616,3
+342,'342','Isle-En-Dodon - Saint-Gaudens','F073AB',50673,3
+344,'344','Boulogne-Sur-Gesse - St-Gaudens','783896',50675,3
+350,'350','Castelnaudary - Villefranche - Toulouse Ups (M)','4D499D',50702,3
+351,'351','Villemur-Sur-Tarn - Fronton - Toulouse','CE1F7E',50703,3
+352,'352','Villematier - Cepet - Toulouse Borderouge (M)','4D499D',50704,3
+353,'353','Bessieres - Gragnague - Balma (M)','ED6EA7',50705,3
+354,'354','Buzet - Montjoire - Toulouse Borderouge (M)','8ACB87',50706,3
+355,'355','Villemur-Sur-Tarn - Montastruc - Toulouse','F57F25',50707,3
+356,'356','Revel - Caraman - Toulouse','D1874E',50708,3
+357,'357','Revel - Fourquevaux - Toulouse','008DCF',50709,3
+358,'358','Fossat - St-Sulpice - Toulouse','4D499D',50710,3
+359,'359','Montesquieu - Carbonne - Noe - Muret Sncf','B74425',50711,3
+360,'360','Le Fousseret - Berat - Muret Sncf','EF72AA',50733,3
+361,'361','Fousseret - Longages - Noe - Muret Sncf','F99B1D',50734,3
+362,'362','Launac - Larra - Merville - Toulouse','F073AB',50735,3
+363,'363','Rieumes - Plaisance - Toulouse','EAC616',50736,3
+364,'364','Rieumes - Lherm - Muret Sncf','8ACB87',50737,3
+365,'365','Boulogne-Sur-Gesse - Samatan - Toulouse','2DA6DD',50738,3
+369,'369','Lasserre - Montaigut-Sur-Save - Toulouse','008DCF',50742,3
+373,'373','Cadours - Mondonville - Toulouse','25BCAD',50767,3
+375,'375','Buzet - Villemur - Fronton Lycee','008DCF',50769,3
+376,'376','Lavaur - Verfeil - Balma (M)','F69B27',50770,3
+377,'377','Verdun - Grisolles - St-Jory - Toulouse','D38449',50771,3
+379,'379','Mauran - Cazeres - Saint-Gaudens','89817F',50773,3
+380,'380','Cazeres - St-Julien - Carbonne Sncf','783896',50795,3
+381,'381','Le Faget - Balma (M)','EC0975',50796,3
+383,'383','Salles-Sur-L''Hers - Ayguesvives - Toulouse Ups (M)','916CAF',50798,3
+388,'388','Verdun - Grenade - Merville - Toulouse Arenes (M)','FFCE05',50803,3
+391,'391','Alan - Aurignac - Saint-Gaudens','F57F25',50827,3
+392,'392','Moncaup - Aspet - Saint-Gaudens','375FA4',50828,3
+393,'393','Melles - St-Beat - St-Gaudens','4CB848',50829,3
+394,'394','Luchon - Montrejeau - St-Gaudens','FFCE05',50830,3
+395,'395','(Val Aran) - Barbazan - St-Gaudens','916CAF',50831,3
+397,'397','Mane - Saint-Gaudens','F13F23',50833,3
+398,'398','Montrejeau - Barbazan - St-Gaudens','2CA5DC',50834,3
+401,'401','Carcassonne - Lezignan','F69B27',51509,3
+402,'402','Axat - Quillan - Limoux - Carcassonne','9E1F62',51510,3
+403,'403','Carcassonne - Castelnaudary','8ACB87',51511,3
+404,'404','Cuxac Cabardes - Carcassonne','916CAF',51512,3
+405,'405','Mirepoix - Carcassonne','38761D',51513,3
+406,'406','Narbonne - Lezignan-Corbieres','718FAB',51514,3
+407,'407','Lagrasse - Narbonne','EE1C25',51515,3
+408,'408','Estagel - Narbonne','B0C638',51516,3
+409,'409','Tourouzelle - Canet Aude - Narbonne','8ACB87',51517,3
+410,'410','Chalabre - Limoux','2B5C9E',51539,3
+411,'411','Limoux - Montreal - Bram','2DA6DD',51540,3
+412,'412','Pepieux - Lezignan Corbieres','916CAF',51541,3
+414,'414','Revel - Castelnaudary','837A75',51543,3
+450,'450','Pamiers - Lavelanet - Montsegur','CCDB2E',51663,3
+451,'451','Lavelanet - Foix','8CCA87',51664,3
+452,'452','Toulouse - Boussens - St Girons','2DA6DD',51665,3
+453,'453','Tarascon - Pamiers','F073AB',51666,3
+454,'454','Foix - Saint Girons','F2931F',51667,3
+455,'455','Sentein - Saint Girons','B8CAA8',51668,3
+456,'456','Saint Lary - Saint Girons','FF8363',51669,3
+457,'457','Aulus - Massat - St Girons - St Lizier','ECC714',51670,3
+500,'500','Quillan - Perpignan','EAC616',52469,3
+503,'503','Salses - Perpignan','DA8330',52472,3
+505,'505','Lansac - Estagel','5DBE79',52474,3
+506,'506','St Paul Fenouillet - Cubieres Sur Cinobles','EE1C25',52475,3
+510,'510','Millas - Perpignan','E95263',52500,3
+511,'511','Thuir - Ille Sur Tet - Vinça','246F25',52501,3
+512,'512','Corbere - Perpignan','AA63A7',52502,3
+520,'520','Prades - Perpignan','2DA6DD',52531,3
+521,'521','Vernet - Perpignan','CBC373',52532,3
+522,'522','Vernet - Prades','8A76B5',52533,3
+523,'523','Mosset - Prades','DDB05D',52534,3
+524,'524','Fontpedrouse - Prades','F10977',52535,3
+525,'525','Py - Prades','DF5C3E',52536,3
+530,'530','Arles Sur Tech - Perpignan','827B75',52562,3
+531,'531','Prats De Mollo - Arles Sur Tech','89D2CB',52563,3
+532,'532','Coustouges - Arles Sur Tech','4A86E8',52564,3
+536,'536','La Preste - Prats De Mollo','89D2CB',52568,3
+540,'540','Cerbere - Perpignan','50B74E',52593,3
+541,'541','Port-Vendres-St Cyprien Plage','FD7E22',52594,3
+542,'542','Saint Cyprien - Perpignan','678FCA',52595,3
+543,'543','Cabestany - Argeles','EC0975',52596,3
+550,'550','Ceret - Argeles','2DA6DD',52624,3
+553,'553','Villelongue Dels Monts - Perpignan','69C8C7',52627,3
+560,'560','Porte Puymorens - Perpignan','8A76B5',52655,3
+561,'561','Formigueres - Mont Louis','783691',52656,3
+564,'564','Pla De Barres - La Cabanasse','68B372',52659,3
+566,'566','Bourg Madame - Mont Louis','FD7E22',52661,3
+569,'569','Formigueres - Err','F072AB',52664,3
+570,'570','Fourques - Perpignan','4661AE',52686,3
+571,'571','Tresserre - Perpignan','F57F25',52687,3
+572,'572','Banyuls Dels Aspres - Perpignan','B74425',52688,3
+573,'573','Brouilla - Perpignan','F073AB',52689,3
+574,'574','Latour Bas Elne - Perpignan','9070B1',52690,3
+601,'601','Castelnau Lez-Lunel-Marsillargues','EE7F00',53431,3
+602,'602','Montpellier - Frontignan - Sète','E43417',53432,3
+603,'603','St Jean Védas - Pézenas - Béziers','3DC4DC',53433,3
+604,'604','Montpellier - A9 - Pézenas','EE7F00',53434,3
+606,'606','Montpellier-Grande Motte-Aigues Mortes','3DC4DC',53436,3
+607,'607','Lattes - Mauguio - Marsillargues','4D499D',53437,3
+608,'608','Montpellier - Ganges - Le Vigan','EE7F00',53438,3
+610,'610','Montpellier - Assas - Ste Croix Q','F073AB',53461,3
+611,'611','Castelnau - Teyran - Campagne','7D2F92',53462,3
+612,'612','Castelnau-Castries - Sommières','FFCE05',53463,3
+614,'614','Montpellier-St Clément R - St Vincent','98C77D',53465,3
+615,'615','Montpellier - St Mathieu - Quissac','3DC4DC',53466,3
+616,'616','Montpellier - Combaillaux - Murles','E43417',53467,3
+617,'617','Montpellier- Montarnaud - Vailhauquès','D38449',53468,3
+620,'620','Navette Aéroport Montpellier','CE1F7E',53492,3
+621,'621','Boirargues-ESMA','AEC616',53493,3
+631,'631','Montpellier - Palavas','EE7F00',53524,3
+632,'632','Sommières-Lunel-Grande Motte','AEC616',53525,3
+633,'633','Pérols - Plage Grand Travers','916CAF',53526,3
+641,'641','Béziers-Colombiers-Nissan','F073AB',53555,3
+642,'642','Béziers-Montady-Capestang-Quarante-Monto','7D2F92',53556,3
+643,'643','Béziers-Marau-Cazouls-Cessenon-Roquebrun','4D499D',53557,3
+644,'644','Béziers-Cornei-Murviel-Causse-St Nazaire','3DC4DC',53558,3
+645,'645','Béziers-Lignan-Thézan-Pailhès','916CAF',53559,3
+646,'646','Béziers-Lieuran-Espon-Puisa-Magalas-Fouz','FFCE05',53560,3
+647,'647','Béziers-Pouzolles-Margon-Roujan- Gabian','FFCE05',53561,3
+648,'648','Béziers-Montblanc-St Thibéry','B74425',53562,3
+649,'649','Béziers-Bessan-Florensac-Pomerol-Pinet','3DC4DC',53563,3
+650,'650','Béziers-Vias-Agde-Marseillan','4B708B',53585,3
+651,'651','Béziers-Villeneuve-Cers-Portiragnes','EE7F00',53586,3
+652,'652','Béziers-Lespignan','50B74E',53587,3
+653,'653','Béziers-Vendres','837A75',53588,3
+654,'654','Béziers-St Chinian-St Pons-La Salvetat','E43417',53589,3
+655,'655','Bédarieux-Magalas-Puissalicon-Béziers','EE7F00',53590,3
+656,'656','Béziers-Valros-Pézenas-St Jean Védas','008DCF',53591,3
+659,'659','Pinet Pomerols FLorensec Marseillan Sète','F073AB',53594,3
+660,'660','Navette Aeroport Béziers-Cap Agde','CE1F7E',53616,3
+661,'661','Montpellier - Gignac - Lodève','CCDB2E',53617,3
+662,'662','Montpellier - Gignac - Clermont Hlt','89D2CB',53618,3
+663,'663','Montpellier - Le Poujol Sur Orb','FFCE05',53619,3
+664,'664','Clermont L''Hérault - Pézenas','F073AB',53620,3
+665,'665','Montpellier - Canet - Aspiran','4D499D',53621,3
+666,'666','Clermont L''Hérault - Fontès','2DA6DD',53622,3
+667,'667','Clermont Hérault - Pouget - Tressan','8CCA87',53623,3
+668,'668','Montpellier - St Guilhem Désert','837A75',53624,3
+669,'669','Pézenas - Roujan - Gabian','E43417',53625,3
+670,'670','Pézenas - Caux - Néffies','916CAF',53647,3
+671,'671','Pézenas - Nizas - Fontès','50B74E',53648,3
+672,'672','St Jean De Védas - Adissan','7D2F92',53649,3
+673,'673','Bélarga - St Paul Et Valmalle','2DA6DD',53650,3
+674,'674','Navette St Guilhem Le Desert','73B749',53651,3
+675,'675','Navette Argileum - Villages Portes','73B749',53652,3
+678,'678','Nissan - Lespignan - Vendres - Plages','C819A8',53655,3
+679,'679','Lodève - St Maurice Navacelles Baume','5BCFD7',53656,3
+680,'680','Lodève - Clermont Hérault - Pézenas','B74425',53678,3
+681,'681','Montpellier - Millau','7D2F92',53679,3
+682,'682','Bédarieux - Olargues - St Pons','3DC4DC',53680,3
+683,'683','Ets Bédarieux - Bousquet - Joncels','8CCA87',53681,3
+685,'685','Montpellier - Bédarieux - St Pons Th','CE1F7E',53683,3
+686,'686','Bédarieux - St Gervais - Plaisance','F073AB',53684,3
+687,'687','Bédarieux - Tour / Orb - Graissessac','9E1F62',53685,3
+688,'688','Bousquet Orb - Ceilhes Rocozels','FFCE05',53686,3
+689,'689','Béziers-Cruzy-Olonzac','F073AB',53687,3
+691,'691','Corresp Ets Béziers / Marché St Chinian','916CAF',53710,3
+692,'692','Marché St Pons - Cassagnoles','EE7F00',53711,3
+693,'693','Corresp Ets Béziers / Marché St Chinian','EE7F00',53712,3
+694,'694','Marché St Pons - Rieussec -La Caunette','EE7F00',53713,3
+695,'695','Marché St Pons - Fraïsse Sur Agout','FFCE05',53714,3
+698,'698','Lignes Réseau Draille','E43417',53717,3
+701,'701','Albi - Carmaux','8ACB87',54392,3
+702,'702','Albi - Gaillac - St Sulpice','D38449',54393,3
+703,'703','Albi - Castres','916CAF',54394,3
+704,'704','Gaillac - Graulhet - Castres','8ACB87',54395,3
+705,'705','Albi - Graulhet - Lavaur','837A75',54396,3
+706,'706','Albi - Requista','F073AB',54397,3
+707,'707','Albi - Cordes','9E1F62',54398,3
+708,'708','Albi - Alban - Lacaune','FFCE05',54399,3
+709,'709','Albi - St Sulpice / Lavaur','2DA6DD',54400,3
+710,'710','Gaillac - Lavaur','008DCF',54422,3
+711,'711','Albi - Cagnac - Carmaux','837A75',54423,3
+712,'712','Albi - Lagrave - Gaillac','F57F25',54424,3
+716,'716','Albi - Valderies - Valence','EE1C25',54428,3
+717,'717','St Sulpice - Montauban','837A75',54429,3
+720,'720','Albi - St Affrique - Millau','008DCF',54453,3
+721,'721','Albi - Gaillac - Montauban','4D499D',54454,3
+753,'753','Castres - Beziers - Valras','8ACB87',54549,3
+756,'756','Graulhet - Toulouse','EE6C4D',54552,3
+760,'760','Castres - Toulouse','B0DB37',54577,3
+761,'761','Castres - Dourgne - Revel','F174AC',54578,3
+762,'762','Castres - St Pons De Thomieres','2DA6DD',54579,3
+763,'763','Castres - Brassac - Lacaune','3D0996',54580,3
+764,'764','Castres - Montredon Labessonnie','F04B45',54581,3
+765,'765','Castres - Lavaur - St Sulpice','D8181E',54582,3
+766,'766','Castres - Roquecourbe - Lacaune','B0C637',54583,3
+767,'767','Castres - Soual - Revel','4D4A9C',54584,3
+768,'768','Mazamet - Soual - Semalens','F57F25',54585,3
+769,'769','Castres - Lacrouzette','F174AC',54586,3
+801,'801','Lamagistere - Moissac - Montauban','25BCAD',55353,3
+802,'802','Lamagistere-Valence-Castel','B0C638',55354,3
+803,'803','Montauban - Castelsarrasin - Moissac','D38449',55355,3
+807,'807','Lauzerte - Moissac - Castelsarrasin','CE1F7E',55359,3
+811,'811','Verdun Sur Garonne - Montauban','4CB848',55384,3
+812,'812','Montauban - Villefranche - Rodez','FFCE05',55385,3
+814,'814','Pompignan - Castelsarrasin','D8181E',55387,3
+830,'830','Bruniquel-Negrepelisse-Montauban','246F25',55445,3
+875,'875','Cahors - Lauzerte','B0C638',55574,3
+876,'876','Figeac - Rocamadour - Padirac','ECC714',55575,3
+877,'877','Souillac - Rocamadour - Biars-Sur-Cere','C11F7E',55576,3
+878,'878','Cahors - St-Cirq-Lapopie - Cajarc','2DA6DD',55577,3
+880,'880','Castelnau-Montratier - Cahors','FFCE05',55600,3
+881,'881','Lalbenque - Cahors','B656A0',55601,3
+882,'882','Montcuq-En-Quercy-Blanc - Cahors','4661AE',55602,3
+883,'883','Limogne-En-Quercy - Cahors','CC3300',55603,3
+884,'884','Lacapelle-Marival - Figeac','25BCAD',55604,3
+885,'885','Latronquiere - Figeac','DDB05D',55605,3
+886,'886','Assier - Figeac','B656A0',55606,3
+887,'887','Saint-Cere - Biars-Sur-Cere','EE6C4D',55607,3
+888,'888','Saint-Denis-Les-Martel - Souillac','783896',55608,3
+889,'889','Figeac - Cahors','F47F24',55609,3
+890,'890','Monsempron-Libos - Cahors','4CB848',55631,3
+891,'891','Vire-Sur-Lot - Luzech - Cahors','F073AB',55632,3
+931,'931','Auch - Tarbes','F04B45',56407,3
+932,'932','Auch - Agen','F57F25',56408,3
+933,'933','Auch - Montauban','2CA7DB',56409,3
+934,'934','Auch - Aire Sur Adour','EAC616',56410,3
+935,'935','Auch - Toulouse','916CAF',56411,3
+951,'951','Condom - Auch','8ACB87',56469,3
+952,'952','Nogaro - Condom','2DA6DD',56470,3
+953,'953','Condom - Agen','2B5C9E',56471,3
+954,'954','Lombez - L''Isle-Jourdain','F04B45',56472,3
+960,'960','Tarbes - Bagneres Bigorre - Mongie','4CB848',56499,3
+961,'961','Tarbes - Marciac - Mont-De-Marsan','FD7E22',56500,3
+962,'962','Lourdes - Bagneres Bigorre - Mongie','',56501,3
+963,'963','Lannemezan - Saint Lary Soulan','EE6C4D',56502,3
+965,'965','Lourdes - Vallees','F073AB',56504,3
+966,'966','Tarbes - Pau','FFCE05',56505,3
+967,'967','Tarbes - Lannemezan','25BACD',56506,3
+10000,'A','Movigo A','AC286D',682474495,3
+20000,'B','Movigo B','6C193A',682474496,3
+30000,'C','Movigo C','F28121',682474497,3
+40000,'D','Movigo D','792B90',682474498,3
+50000,'E','Movigo E','FAB040',682474499,3
+60000,'F','Movigo F','EF77AD',682474500,3
+21121400,'BALAD','Navette Lacaune - La Salvetat','273890',-2115847615,3
+191591800,'SOIR','MOVIGO Du Soir','0F0301',-776884217,3
+209120046,'TIL46','Le Transport Utile','36D8DE',-1579680984,3
+1401220000,'NAV','Navette Urbaine - Grau Roi','24C5FF',-1389512677,3
+12916250001,'LIPY1','Granges D''Astau','3282F6',72442027,3
+12916250002,'LIPY2','Luchon - Peyragudes','F08650',72442028,3
+12916250003,'LIPY3','Luchon - Hospices De France','39107B',72442029,3
+12916250004,'LIPY4','Luchon - Le Mourtis','367E7F',72442030,3
+12916250005,'LIPY5','Grottes De Gargas','EA3FF7',72442031,3
+12916250006,'LIPY6','Thermes Luchon','001070',72442032,3
+13120914000,'MATIN','MOVIGO Du Matin','273890',1680445219,3
+19122012400,'SAV-AX','Navette Savign''Ax','44733E',-1202489938,3
+209125150001,'TILEO1','Tileo 1','2A329B',-596852013,3
+209125150002,'TILEO2','Tileo 2','FF5549',-596852012,3

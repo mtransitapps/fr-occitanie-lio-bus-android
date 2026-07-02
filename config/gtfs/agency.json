@@ -1,8 +1,17 @@
 {
+    "agency_id_cleanup_regex": ".*",
+    "agency_id_cleanup_regex_comment": "multiple agency IDs for 1 module & 1 GTFS-RT",
     "target_route_type_id": 3,
     "default_color": "CB1C27",
     "default_color_comment": "RED (from website)",
     "default_color_enabled": true,
     "default_strings_cleaner_enabled": true,
-    "ignore_upper_case_words": []
+    "to_lower_upper_case_strings": true,
+    "to_lower_upper_case_words_todo_later": true,
+    "ignore_upper_case_words": [
+        "ESMA",
+        "MOVIGO",
+        "SNCF",
+        "TILEO"
+    ]
 }
